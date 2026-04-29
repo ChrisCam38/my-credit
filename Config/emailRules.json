@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "LuloBank-Purchase",
+    "Bank":  "Lulo Bank",
+    "From": "notificaciones@lulobank.com",
+    "Subject": "Compra realizada",
+    "CategoryLabel": "Purchase",
+    "StatusLabel": "Purchase/Processed"
+  },
+  {
+    "Name": "Rappi-Purchase",
+    "Bank": "Rappi",
+    "From": "noreply@rappicard.co",
+    "Subject": "RappiCard - Resumen de transacción",
+    "CategoryLabel": "Purchase",
+    "StatusLabel": "Processed"
+  },
+  {
+    "Name": "Addi-Purchase",
+    "Bank": "Addi",
+    "From": "soporte@addi.com",
+    "Subject": "Nos encantó ir de compras contigo.",
+    "CategoryLabel": "Purchase",
+    "StatusLabel": "Processed"
+  }
+
+]
